@@ -105,7 +105,7 @@ def montar(linhas, cadastro, saida):
     # ---------------- Parâmetros ----------------
     header(par, 1, ["Parâmetro", "Valor", "Observação"], widths=[46, 14, 70])
     params = [
-        ("Tolerância por marcação (minutos)", 5, "CLT art. 58 §1º. Acima disso conta atraso/saída."),
+        ("Tolerância de atraso/saída (minutos)", 10, "Igual ao sistema de ponto (limite diário da CLT, art. 58 §1º). Acima disso conta."),
         ("Limite: faltas (com ou sem justificativa)", 0, "Critério 01 do cartaz. Atestado conta como falta."),
         ("Limite: medidas disciplinares", 0, "Critério 02. Lançar na aba Medidas."),
         ("Limite: atrasos sem justificativa", 1, "Critério 03."),
@@ -514,7 +514,7 @@ def montar(linhas, cadastro, saida):
         ("s", "COMO CADA OCORRÊNCIA É IDENTIFICADA"),
         ("", "Dia útil: dia com horário previsto no espelho. Férias, folga, feriado e abono do dia inteiro ficam fora da conta."),
         ("", "Falta: dia útil com situação FALTA ou ATESTADO no espelho."),
-        ("", "Atraso: 1ª batida depois da entrada prevista + tolerância (5 min)."),
+        ("", "Atraso: 1ª batida depois da entrada prevista + tolerância (10 min, igual ao sistema de ponto)."),
         ("", "Saída antecipada: última batida antes da saída prevista − tolerância E saldo do dia negativo (quem entrou antes e cumpriu a jornada não é penalizado)."),
         ("", "Justificada: coluna Justificativa com termo aceito (Parâmetros) ou marcação (AB) abono parcial / (AT) atestado parcial no dia."),
         ("", "Ajuste: dia com marcação (A). Ajuste coletivo (≥50% de quem bateu ponto no dia e ≥3 pessoas, ex.: falha do relógio) não conta."),

@@ -32,7 +32,7 @@ versionada porque contém dados reais.
 - A fonte oficial é a importação do Excel (versão mais recente do espelho). O PDF serve para auditoria.
 - **Dia útil**: dia com horário previsto. Férias, folga, feriado e abono ficam fora.
 - **Falta**: FALTA ou ATESTADO em dia útil (critério 01: "com ou sem justificativa").
-- **Atraso**: 1ª batida depois da entrada prevista + tolerância.
+- **Atraso**: 1ª batida depois da entrada prevista + tolerância de 10 min, a mesma do sistema de ponto. Foi decidida em 18/12/2026, depois de testar 5 min, que divergia do espelho.
 - **Saída antecipada**: última batida antes da saída prevista − tolerância **e** saldo do dia negativo.
 - **Justificada**: coluna Justificativa com termo aceito, ou marcação (AB)/(AT) no dia.
 - **Ajuste**: dia com (A). O ajuste coletivo (≥ 50% de quem bateu ponto no dia e ≥ 3 pessoas) não conta.
